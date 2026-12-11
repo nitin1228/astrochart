@@ -1,7 +1,4 @@
 <?php
-/* echo "<pre>";
-print_r($_POST);
-echo "</pre>"; */
 include 'apis/location.php'; // Adjust path if needed
 include 'helpers/calculationService.php';
 include 'helpers/basics.php';
@@ -80,7 +77,6 @@ if ($response === null) {
     $cache->set($cacheKey, $response);
 }
 
-// exit($jsonPayload);
 
 $output = json_decode($response)->output[1];
 $asc = $output->Ascendant;
@@ -98,11 +94,6 @@ foreach ($output as $i => $pl) {
     if ($plh < 1) {
         $plh += 12;
     }
-    /* echo "<pre>";
-        var_dump($pl);
-        echo "</pre>";
-        exit; */
-    // array_push($house[$plh], ['body' => substr($i, 0, 2), 'deg' => $pl->normDegree, 'r' => $pl->isRetro]);
     $planets[] = [
         'planet' => substr($i, 0, 2),
         'rashi' => rashiName($sign),
@@ -135,9 +126,6 @@ $calc = new Calculation();
 
 $svg = $calc->generateChart();
 $planets = $calc->addKarakFieldInPlanets();
-/* echo "<pre>";
-        print_r($planets);
-        echo "</pre>"; */
 $startDasha = $calc->calculateStartDasha($moonDegree);
 $lord = $startDasha['lord'];
 $remaining = $startDasha['remaining'];
