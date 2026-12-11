@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 500 500" preserveAspectRatio="xMidYMid meet">
+
+	<defs>
+		<radialGradient id="lightCosmic" cx="50%" cy="50%" r="65%">
+			<stop offset="0%" stop-color="#fff4c1" />   <!-- soft golden glow -->
+			<stop offset="55%" stop-color="#ffb347" />  <!-- warm orange -->
+			<stop offset="100%" stop-color="#d8423a" /> <!-- deep cosmic red -->
+		</radialGradient>
+	</defs>
+	<rect x="1" y="1" width="399" height="399" stroke="#9c3b1e" stroke-width="2" fill="url(#lightCosmic)" />
+	<polygon points="200,1 399,200 200,399 1,200" fill="#ffd27f" stroke="#b35228" stroke-width="2" />
+	<line x1="1" y1="1" x2="400" y2="400" stroke="#d32f2f" stroke-width="2" />
+	<line x1="1" y1="400" x2="400" y2="1" stroke="#d32f2f" stroke-width="2" />
+
+	<text x="195" id="r1" y="184"  font-size="14">1</text>
+	<text x="97" id="r2" y="95"  font-size="14">2</text>
+	<text x="84" id="r3" y="105"  font-size="14">3</text>
+	<text x="182" id="r4" y="208"  font-size="14">4</text>
+	<text x="84" id="r5" y="305"  font-size="14">5</text>
+	<text x="97" id="r6" y="315"  font-size="14">6</text>
+	<text x="195" id="r7" y="224"  font-size="14">7</text>
+	<text x="296" id="r8" y="315"  font-size="14">8</text>
+	<text x="305" id="r9" y="305"  font-size="14">9</text>
+	<text x="207" id="r10" y="208"  font-size="14">10</text>
+	<text x="305" id="r11" y="105"  font-size="14">11</text>
+	<text x="294" id="r12" y="90"  font-size="14">12</text>
+
+	
+	<text x="185" id="h1t1" y="165" font-size="16"></text>
+	<text x="185" id="h1t2" y="145" font-size="16"></text>
+	<text x="185" id="h1t3" y="125" font-size="16"></text>
+	<text x="185" id="h1t4" y="105" font-size="16"></text>
+	<text x="185" id="h1t5" y="85" font-size="16"></text>
+	<text x="185" id="h1t6" y="65" font-size="16"></text>
+	<text x="185" id="h1t7" y="45" font-size="16"></text>
+	<text x="130" id="h1t8" y="110" font-size="16"></text>
+	<text x="234" id="h1t9" y="110" font-size="16"></text>
+
+	<!-- <tspan dy="-2" font-size="12">(21)</tspan> -->
+	<text x="20" id="h2t4" y="18" font-size="16"></text>
+	<text x="63" id="h2t2" y="18" font-size="16"></text>
+	<text x="106" id="h2t3" y="18" font-size="16"></text>
+	<text x="149" id="h2t6" y="18" font-size="16"></text>
+	<text x="45" id="h2t5" y="38" font-size="16"></text>
+	<text x="88" id="h2t1" y="38" font-size="16"></text>
+	<text x="131" id="h2t7" y="38" font-size="16"></text>
+	<text x="70" id="h2t8" y="58" font-size="16"></text>
+	<text x="113" id="h2t9" y="58" font-size="16"></text>
+
+	<text x="4" id="h3t5s" y="44" font-size="16"></text>
+	<text x="4" id="h3t2" y="64" font-size="16"></text>
+	<text x="4" id="h3t3" y="84" font-size="16"></text>
+	<text x="4" id="h3t7" y="104" font-size="16"></text>
+	<text x="4" id="h3t1" y="124" font-size="16"></text>
+	<text x="4" id="h3t6" y="144" font-size="16"></text>
+	<text x="4" id="h3t8" y="164" font-size="16"></text>
+	<text x="44" id="h3t9" y="84" font-size="16"></text>
+	<text x="44" id="h3t4" y="124" font-size="16"></text>
+
+	<text x="85" id="h4t1" y="265" font-size="16"></text>
+	<text x="85" id="h4t2" y="245" font-size="16"></text>
+	<text x="85" id="h4t3" y="225" font-size="16"></text>
+	<text x="85" id="h4t4" y="205" font-size="16"></text>
+	<text x="85" id="h4t5" y="185" font-size="16"></text>
+	<text x="85" id="h4t6" y="165" font-size="16"></text>
+	<text x="85" id="h4t7" y="145" font-size="16"></text>
+	<text x="30" id="h4t8" y="210" font-size="16"></text>
+	<text x="130" id="h4t9" y="210" font-size="16"></text>
+
+	<text x="4" id="h5t1" y="244" font-size="16"></text>
+	<text x="4" id="h5t2" y="264" font-size="16"></text>
+	<text x="4" id="h5t3" y="284" font-size="16"></text>
+	<text x="4" id="h5t4" y="304" font-size="16"></text>
+	<text x="4" id="h5t5" y="324" font-size="16"></text>
+	<text x="4" id="h5t6" y="344" font-size="16"></text>
+	<text x="4" id="h5t7" y="364" font-size="16"></text>
+	<text x="44" id="h5t8" y="284" font-size="16"></text>
+	<text x="44" id="h5t9" y="324" font-size="16"></text>
+
+	
+	<text x="20" id="h6t1" y="392"font-size="16"></text>
+	<text x="63" id="h6t2" y="392"font-size="16"></text>
+	<text x="106" id="h6t3" y="392"font-size="16"></text>
+	<text x="149" id="h6t4" y="392"font-size="16"></text>
+	<text x="45" id="h6t5" y="372"font-size="16"></text>
+	<text x="88" id="h6t6" y="372"font-size="16"></text>
+	<text x="131" id="h6t7" y="372"font-size="16"></text>
+	<text x="70" id="h6t8" y="352"font-size="16"></text>
+	<text x="113" id="h6t9" y="352"font-size="16"></text>
+
+	<text x="185" id="h7t1" y="365" font-size="16"></text>
+	<text x="185" id="h7t2" y="345" font-size="16"></text>
+	<text x="185" id="h7t3" y="325" font-size="16"></text>
+	<text x="185" id="h7t4" y="305" font-size="16"></text>
+	<text x="185" id="h7t5" y="285" font-size="16"></text>
+	<text x="185" id="h7t6" y="265" font-size="16"></text>
+	<text x="185" id="h7t7" y="245" font-size="16"></text>
+	<text x="130" id="h7t8" y="310" font-size="16"></text>
+	<text x="234" id="h7t9" y="310" font-size="16"></text>
+
+	<text x="220" id="h8t1" y="392"font-size="16"></text>
+	<text x="263" id="h8t2" y="392"font-size="16"></text>
+	<text x="306" id="h8t3" y="392"font-size="16"></text>
+	<text x="349" id="h8t4" y="392"font-size="16"></text>
+	<text x="245" id="h8t5" y="372"font-size="16"></text>
+	<text x="288" id="h8t6" y="372"font-size="16"></text>
+	<text x="331" id="h8t7" y="372"font-size="16"></text>
+	<text x="270" id="h8t8" y="352"font-size="16"></text>
+	<text x="313" id="h8t9" y="352"font-size="16"></text>
+
+	<text x="365" id="h9t5" y="244" font-size="16"></text>
+	<text x="365" id="h9t2" y="264" font-size="16"></text>
+	<text x="365" id="h9t1" y="284" font-size="16"></text>
+	<text x="365" id="h9t4" y="304" font-size="16"></text>
+	<text x="365" id="h9t3" y="324" font-size="16"></text>
+	<text x="365" id="h9t6" y="344" font-size="16"></text>
+	<text x="365" id="h9t7" y="364" font-size="16"></text>
+	<text x="315" id="h9t8" y="284" font-size="16"></text>
+	<text x="315" id="h9t9" y="324" font-size="16"></text>
+
+	<text x="285" id="h10t1" y="265" font-size="16"></text>
+	<text x="285" id="h10t2" y="245" font-size="16"></text>
+	<text x="285" id="h10t3" y="225" font-size="16"></text>
+	<text x="285" id="h10t4" y="205" font-size="16"></text>
+	<text x="285" id="h10t5" y="185" font-size="16"></text>
+	<text x="285" id="h10t6" y="165" font-size="16"></text>
+	<text x="285" id="h10t7" y="145" font-size="16"></text>
+	<text x="230" id="h10t8" y="210" font-size="16"></text>
+	<text x="330" id="h10t9" y="210" font-size="16"></text>
+
+	<text x="365" id="h11t1" y="44" font-size="16"></text>
+	<text x="365" id="h11t2" y="64" font-size="16"></text>
+	<text x="365" id="h11t3" y="84" font-size="16"></text>
+	<text x="365" id="h11t4" y="104" font-size="16"></text>
+	<text x="365" id="h11t5" y="124" font-size="16"></text>
+	<text x="365" id="h11t6" y="144" font-size="16"></text>
+	<text x="365" id="h11t7" y="164" font-size="16"></text>
+	<text x="315" id="h11t8" y="184" font-size="16"></text>
+	<text x="315" id="h11t9" y="124" font-size="16"></text>
+
+	<text x="220" id="h12t4" y="18" font-size="16"></text>
+	<text x="263" id="h12t2" y="18" font-size="16"></text>
+	<text x="306" id="h12t3" y="18" font-size="16"></text>
+	<text x="349" id="h12t5" y="18" font-size="16"></text>
+	<text x="245" id="h12t1" y="38" font-size="16"></text>
+	<text x="288" id="h12t6" y="38" font-size="16"></text>
+	<text x="331" id="h12t7" y="38" font-size="16"></text>
+	<text x="270" id="h12t8" y="58" font-size="16"></text>
+	<text x="313" id="h12t9" y="58" font-size="16"></text>
+</svg>

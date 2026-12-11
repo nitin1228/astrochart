@@ -1,0 +1,70 @@
+/* Make full page height layout */
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.app-header {
+    height: 110px;
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, #ffc933, #b35228, #d8423a);
+
+    img {
+        height: 80px;
+        width: auto;
+    }
+}
+
+/* Body background (soft match to header tones) */
+body {
+    background: #fff4e6; // warm light peach tone
+}
+
+/* Content expands and pushes footer down */
+.content {
+    flex: 1;
+    padding: 30px 50px;
+}
+
+/* Footer */
+.app-footer {
+    background: linear-gradient(to right, #e24545, #9e0b0b);
+    color: #fff;
+}
+.card {
+    background: linear-gradient(to bottom right, #fff8f4, #ffe9df);
+    color: #5a2a1b;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(216, 66, 58, 0.10);
+
+    .card-title {
+        padding: 18px 20px 10px;
+        border-bottom: 2px solid #ffd2c2;
+
+        h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #d8423a;
+        }
+    }
+}
+table {
+    tr {
+        >th,
+        >td {
+            background-color: transparent !important;
+            color:#6b2c1a !important;
+        }
+    }
+}
